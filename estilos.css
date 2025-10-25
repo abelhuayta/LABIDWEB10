@@ -1,0 +1,149 @@
+/* Reset suave */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    background-color: #0a0a0c;
+    color: #e5e5e5;
+}
+
+/* NAV */
+header {
+    background-color: #111;
+    border-bottom: 2px solid #b69232;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+    padding: 15px 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #e5e5e5;
+    font-weight: bold;
+    padding: 6px 10px;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #b69232;
+    color: #111;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(180deg, #a00f0f 0%, #4d0000 100%);
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #fff;
+    text-shadow: 0 0 10px #b69232;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* TARJETAS */
+.cards,
+.portafolio-list,
+.team {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 50px 20px;
+}
+
+.cards article,
+.portafolio-list article,
+.team article {
+    background: #1a1a1d;
+    border: 1px solid #b69232;
+    padding: 20px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cards article:hover,
+.portafolio-list article:hover,
+.team article:hover {
+    background: #b69232;
+    color: #111;
+}
+
+/* TITULOS */
+h2 {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 32px;
+    color: #b69232;
+}
+
+/* FORMULARIO */
+.formulario {
+    max-width: 420px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 12px;
+    background: #1a1a1d;
+    color: #fff;
+    border: 1px solid #b69232;
+    border-radius: 5px;
+}
+
+.formulario button {
+    padding: 14px;
+    background: #b69232;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    color: #000;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.formulario button:hover {
+    background-color: #d4b252;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    border-top: 2px solid #b69232;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .hero h1 {
+        font-size: 34px;
+    }
+}
